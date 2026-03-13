@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mental Health Chatbot</title>
+</head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<body>
+
+<h1>Mental Health Chatbot</h1>
+
+<div id="chatbox"></div>
+
+<input id="userInput" type="text" placeholder="Type your message...">
+<button onclick="sendMessage()">Send</button>
+
+<script>
+
+function sendMessage(){
+
+let input = document.getElementById("userInput").value
+
+fetch("/get",{
+method:"POST",
+headers:{"Content-Type":"application/x-www-form-urlencoded"},
+body:"msg="+input
+})
+.then(response=>response.json())
+.then(data=>{
+
+let chat = document.getElementById("chatbox")
+
+chat.innerHTML += "<p><b>You:</b> "+input+"</p>"
+chat.innerHTML += "<p><b>Bot:</b> "+data.response+"</p>"
+
+})
+
+}
+
+</script>
+
+</body>
+</html>

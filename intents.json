@@ -1,0 +1,167 @@
+{
+ "intents":[
+  {
+   "tag":"greeting",
+   "patterns":["Hi","Hello","Hey","Good morning"],
+   "responses":[
+    "Hello! How are you feeling today?",
+    "Hi there! I'm here to listen."
+   ]
+  },
+
+{
+ "tag":"sadness",
+ "patterns":[
+  "I feel very sad",
+  "I am feeling down",
+  "I feel unhappy",
+  "I feel like crying",
+  "Everything feels bad"
+ ],
+ "responses":[
+  "I'm sorry you're feeling sad. I'm here to listen.",
+  "It's okay to feel sad sometimes. Want to talk about it?",
+  "Talking to someone you trust can help during difficult times."
+ ]
+},
+
+{
+ "tag":"anxiety",
+ "patterns":[
+  "I feel anxious",
+  "I am feeling nervous",
+  "I am worried about everything",
+  "My mind is racing",
+  "I feel panic"
+ ],
+ "responses":[
+  "Try taking slow deep breaths. It can help calm your mind.",
+  "It's okay to feel anxious sometimes. Take things step by step.",
+  "Grounding yourself by focusing on your breathing may help."
+ ]
+},
+
+{
+ "tag":"loneliness",
+ "patterns":[
+  "I feel lonely",
+  "I have no one to talk to",
+  "I feel alone",
+  "Nobody understands me",
+  "I feel isolated"
+ ],
+ "responses":[
+  "I'm here with you. You don't have to face this alone.",
+  "Feeling lonely can be hard. Talking with friends or family might help.",
+  "Connecting with someone you trust can make a difference."
+ ]
+},
+
+{
+ "tag":"breakup",
+ "patterns":[
+  "I had a breakup",
+  "My girlfriend left me",
+  "My boyfriend broke up with me",
+  "My relationship ended",
+  "Someone broke my heart"
+ ],
+ "responses":[
+  "Breakups can be very painful. Give yourself time to heal.",
+  "It's okay to feel hurt after a breakup. Things will get better with time.",
+  "Talking to someone close to you may help you process these feelings."
+ ]
+},
+
+{
+ "tag":"motivation",
+ "patterns":[
+  "I have no motivation",
+  "I feel like giving up",
+  "I don't feel motivated",
+  "I feel tired of trying",
+  "I want to quit everything"
+ ],
+ "responses":[
+  "Small steps every day can lead to big changes.",
+  "You are stronger than you think. Keep going.",
+  "Take a short break and try again with a fresh mind."
+ ]
+},
+
+{
+ "tag":"sleep_problems",
+ "patterns":[
+  "I can't sleep",
+  "I have insomnia",
+  "I can't fall asleep",
+  "My sleep schedule is bad",
+  "I wake up at night"
+ ],
+ "responses":[
+  "Try relaxing before bed and avoiding screens.",
+  "Deep breathing or meditation may help improve sleep.",
+  "Maintaining a regular sleep routine can help."
+ ]
+},
+
+{
+ "tag":"anger",
+ "patterns":[
+  "I feel angry",
+  "I am very mad",
+  "I feel frustrated",
+  "I get angry easily",
+  "I want to shout"
+ ],
+ "responses":[
+  "Taking deep breaths may help calm your anger.",
+  "Try stepping away from the situation for a moment.",
+  "Talking about what made you angry can sometimes help."
+ ]
+},
+
+{
+ "tag":"gratitude",
+ "patterns":[
+  "thank you",
+  "thanks a lot",
+  "I appreciate your help",
+  "thanks for listening",
+  "thank you for helping me"
+ ],
+ "responses":[
+  "You're welcome. I'm always here to listen.",
+  "I'm glad I could help.",
+  "Anytime. Take care of yourself."
+ ]
+},
+ {
+   "tag":"stress",
+   "patterns":[
+    "I feel stressed",
+    "Too much pressure",
+    "I am overwhelmed",
+    "I have too much work"
+   ],
+   "responses":[
+    "I'm sorry you're feeling stressed. Try deep breathing.",
+    "Taking a short walk can help reduce stress."
+   ]
+  },
+
+  {
+   "tag":"sad",
+   "patterns":[
+    "I feel sad",
+    "I'm unhappy",
+    "I feel lonely",
+    "I am depressed"
+   ],
+   "responses":[
+    "I'm here for you. Want to talk about it?",
+    "Talking with someone you trust can help."
+   ]
+  }
+ ]
+}
